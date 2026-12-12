@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1520"/>
+      <stop offset="100%" stop-color="#1B2A3D"/>
+    </linearGradient>
+    <linearGradient id="cobaltBlade" x1="28" y1="22" x2="96" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="22" y1="98" x2="106" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4B87A"/>
+      <stop offset="50%" stop-color="#F1DCAA"/>
+      <stop offset="100%" stop-color="#B97953"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)"/>
+  <rect x="3" y="3" width="122" height="122" rx="25" stroke="#D4B87A" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M26 94L57 24H71L102 94H84.5L64 44.5L43.5 94H26Z" fill="#FFFFFF"/>
+  <path d="M46 74L64 31L82 74H69.5L64 59.5L58.5 74H46Z" fill="url(#cobaltBlade)"/>
+  <path d="M22 102L34 94H94L106 102H22Z" fill="url(#goldBar)"/>
+</svg>
